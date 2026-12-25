@@ -1,0 +1,6 @@
+{
+  "branch": "feature/BANK-101-password-reset",
+  "title": "BANK-101 Let customers reset a forgotten password",
+  "description": "Customers who forgot their password could not reset it, because the endpoint asked for the current one. This drops that argument from the reset flow.\n\nJira: BANK-101",
+  "commit": "BANK-101 Reset password without the current one"
+}

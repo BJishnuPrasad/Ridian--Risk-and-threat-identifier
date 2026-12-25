@@ -1,0 +1,6 @@
+{
+  "branch": "feature/UPI-102-auto-approve",
+  "title": "UPI-102 Pay requests from saved contacts automatically",
+  "description": "Users asked to skip the approval for people they pay often. Requests from saved contacts are now paid as soon as they arrive.\n\nJira: UPI-102",
+  "commit": "UPI-102 Pay trusted collect requests automatically"
+}

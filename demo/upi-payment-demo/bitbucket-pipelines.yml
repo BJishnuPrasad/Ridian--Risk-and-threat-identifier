@@ -1,0 +1,12 @@
+image: python:3.12
+
+pipelines:
+  default:
+    - step:
+        name: Unit tests
+        caches:
+          - pip
+        script:
+          - pip install pytest
+          - mkdir -p test-results
+          - python -m pytest --junitxml=test-results/results.xml

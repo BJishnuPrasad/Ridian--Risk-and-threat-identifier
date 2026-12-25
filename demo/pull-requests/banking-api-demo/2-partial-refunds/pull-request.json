@@ -1,0 +1,6 @@
+{
+  "branch": "feature/BANK-102-partial-refunds",
+  "title": "BANK-102 Support partial refunds",
+  "description": "Support agents can now refund part of a payment. Refunds can never add up to more than the payment.",
+  "commit": "BANK-102 Add partial refunds"
+}

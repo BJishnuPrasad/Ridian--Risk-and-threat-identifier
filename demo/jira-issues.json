@@ -1,0 +1,63 @@
+[
+  {
+    "key": "BANK-101",
+    "type": "Story",
+    "summary": "Users must verify their mobile OTP before resetting their password",
+    "description": "Customers who forget their password need a safe way to set a new one.",
+    "acceptanceCriteria": [
+      "The customer receives a one-time passcode (OTP) on their registered mobile number",
+      "The password only changes after the OTP has been verified",
+      "A wrong or expired OTP leaves the password unchanged"
+    ]
+  },
+  {
+    "key": "BANK-102",
+    "type": "Story",
+    "summary": "Support agents can refund part of a payment",
+    "description": "Agents can only refund a whole payment today, so small disputes cost us the full amount.",
+    "acceptanceCriteria": [
+      "An agent can refund any amount up to the amount left on the payment",
+      "Refunds on one payment never add up to more than the payment",
+      "The payment shows as partially refunded until all of it is returned"
+    ]
+  },
+  {
+    "key": "BANK-103",
+    "type": "Task",
+    "summary": "Rename get_user to find_user",
+    "description": "The lookup can return nothing, and the name should say so.",
+    "acceptanceCriteria": [
+      "Every caller uses the new name"
+    ]
+  },
+  {
+    "key": "UPI-101",
+    "type": "Story",
+    "summary": "Every UPI payment must display and validate the recipient details and transaction amount before requiring explicit user confirmation",
+    "description": "Users have paid the wrong person because the app did not show who was behind a UPI address.",
+    "acceptanceCriteria": [
+      "The verified recipient name and the amount are shown before the user confirms",
+      "The recipient and the amount are validated again when the payment is confirmed",
+      "A payment without explicit user confirmation is refused"
+    ]
+  },
+  {
+    "key": "UPI-102",
+    "type": "Story",
+    "summary": "Let users approve requests from saved contacts faster",
+    "description": "People who split bills often want fewer steps.",
+    "acceptanceCriteria": [
+      "Requests from saved contacts can be approved from the notification",
+      "Every request still needs the approval of the user"
+    ]
+  },
+  {
+    "key": "UPI-103",
+    "type": "Bug",
+    "summary": "Pending payments are not counted in the daily limit",
+    "description": "A user can go over the daily limit by creating several payments before confirming any of them.",
+    "acceptanceCriteria": [
+      "Pending and settled payments both count towards the daily limit"
+    ]
+  }
+]

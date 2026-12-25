@@ -1,0 +1,48 @@
+modules:
+  jira:globalPage:
+    - key: ridian-global-page
+      title: Ridian
+      layout: basic
+      resource: main
+      resolver:
+        function: app
+  jira:adminPage:
+    - key: ridian-admin-page
+      title: Ridian settings
+      layout: basic
+      resource: main
+      resolver:
+        function: admin
+  consumer:
+    - key: analysis-queue-consumer
+      queue: analysis-queue
+      function: analysis-consumer
+  llm:
+    - key: ridian-llm
+      model:
+        - claude
+  function:
+    - key: app
+      handler: index.app
+    - key: admin
+      handler: index.admin
+    - key: analysis-consumer
+      handler: index.analysisConsumer
+      timeoutSeconds: 900
+resources:
+  - key: main
+    path: static/ridian/dist
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+    - storage:app
+  external:
+    fetch:
+      backend:
+        - address: https://api.bitbucket.org
+app:
+  id: ari:cloud:ecosystem::app/83f8f73b-3834-4890-8a70-bb7c210c2462
+  runtime:
+    name: nodejs22.x
+    memoryMB: 1024

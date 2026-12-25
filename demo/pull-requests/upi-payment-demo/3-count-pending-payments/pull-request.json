@@ -1,0 +1,6 @@
+{
+  "branch": "fix/UPI-103-daily-limit",
+  "title": "UPI-103 Count pending payments towards the daily limit",
+  "description": "Several payments could be created at once and go over the limit together, because only settled ones were counted.\n\nJira: UPI-103",
+  "commit": "UPI-103 Count pending payments towards the limit"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "ridian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Context-aware pull request review for Bitbucket Cloud and Jira, built on Atlassian Forge.",
+  "license": "UNLICENSED",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm install && npm --prefix static/ridian install",
+    "typecheck": "tsc --noEmit && npm --prefix static/ridian run typecheck",
+    "test": "vitest run",
+    "test:python": "python3 -m pytest tests/python -q",
+    "build": "npm --prefix static/ridian run build",
+    "deploy": "npm run build && forge deploy",
+    "preview": "node dev/preview.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/events": "^3.0.13",
+    "@forge/kvs": "^2.1.5",
+    "@forge/llm": "^1.1.2",
+    "@forge/resolver": "^2.0.2",
+    "@lezer/common": "^1.5.7",
+    "@lezer/python": "^1.1.22",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

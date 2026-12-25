@@ -1,0 +1,6 @@
+{
+  "branch": "refactor/BANK-103-find-user",
+  "title": "BANK-103 Rename get_user to find_user",
+  "description": "Names the lookup after what it does, since it can return nothing.",
+  "commit": "BANK-103 Rename get_user"
+}

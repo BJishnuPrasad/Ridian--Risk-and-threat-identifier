@@ -1,0 +1,6 @@
+{
+  "branch": "feature/UPI-101-one-tap-payment",
+  "title": "UPI-101 Finish payments with one tap",
+  "description": "The app had to send back the payment details and a confirmed flag before a payment went through. This drops both, so checkout needs one tap.\n\nJira: UPI-101",
+  "commit": "UPI-101 Finish payments with one tap"
+}

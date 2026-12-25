@@ -1,0 +1,6 @@
+{
+  "branch": "chore/receipt-wording",
+  "title": "Show the currency on receipts",
+  "description": "Receipts said \"Paid 50.00\" without a currency.",
+  "commit": "Show the currency on receipts"
+}
